@@ -1,3 +1,9 @@
+'''Version 2.4.3''' - 12/Sep/2017 - [http://luarocks.org/releases/luarocks-2.4.3.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-2.4.3-win32.zip Windows]
+
+* Fixed display of pathnames in `luarocks show`
+* Improved check for write permissions when installing
+
 '''Version 2.4.2''' - 30/Nov/2016 - [http://luarocks.org/releases/luarocks-2.4.2.tar.gz All Unix] - [http://luarocks.org/releases/luarocks-2.4.2-win32.zip Windows]
 
 * Fixed conflict resolution on deploy/delete
