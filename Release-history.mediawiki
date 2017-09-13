@@ -3,6 +3,7 @@
 
 * Fixed display of pathnames in `luarocks show`
 * Improved check for write permissions when installing
+* Plus assorted bugfixes and improvements
 
 '''Version 2.4.2''' - 30/Nov/2016 - [http://luarocks.org/releases/luarocks-2.4.2.tar.gz All Unix] - [http://luarocks.org/releases/luarocks-2.4.2-win32.zip Windows]
 
