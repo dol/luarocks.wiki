@@ -1,3 +1,12 @@
+'''Version 2.4.4''' - 12/Mar/2018 - [http://luarocks.org/releases/luarocks-2.4.4.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-2.4.4-win32.zip Windows]
+
+* Do not halt a package deletion process when a file from the package is missing
+* Updated bundled binaries in Windows package: Lua 5.1.5, Wget 1.19.4, 7zip 18.01
+* Updated Windows installer to better handle gcc toolchains
+* Fix detection of directories on Windows
+* Fixes .def generation on Windows
+
 '''Version 2.4.3''' - 12/Sep/2017 - [http://luarocks.org/releases/luarocks-2.4.3.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-2.4.3-win32.zip Windows]
 
