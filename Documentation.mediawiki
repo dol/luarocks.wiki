@@ -31,6 +31,7 @@ These pages explain some concepts about LuaRocks:
 ** [[Platform-agnostic external dependencies]] - How to specify dependencies on non-Lua libraries in a portable manner.
 ** [[Paths and external dependencies]] - Configuring path for Lua and other C modules needed by rocks.
 * [[Using LuaRocks]] - How to use LuaRocks once it is installed and configured.
+** [[Namespaces]] - How LuaRocks understand namespaces (as in `luarocks install account/rock`)
 
 == Command-line tools ==
 
