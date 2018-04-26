@@ -1,4 +1,4 @@
-This page is the index of documentation resources for LuaRocks. If you don't find the answers to your questions here, contact us via the [[mailing list]]!
+This page is the index of documentation resources for LuaRocks. If you don't find the answers to your questions here, contact us on the [https://gitter.im/luarocks/luarocks Gitter chat-room]!
 
 == Quick start ==
 
@@ -53,7 +53,7 @@ These pages explain some concepts about LuaRocks:
 == Support / more resources ==
 
 * On LuaRocks:
-** [[Mailing list|LuaRocks mailing list]] - for all things LuaRocks!
+** [https://gitter.im/luarocks/luarocks Gitter chat-room] - for all things LuaRocks!
 * On Lua:
 ** [http://www.lua.org/lua-l.html Lua mailing list] - for questions about the Lua language itself or specific Lua modules (most module authors hang out there!)
 ** [http://www.lua.org/docs.html Lua documentation] - documentation on the Lua language, including the reference manual
