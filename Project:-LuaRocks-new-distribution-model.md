@@ -34,8 +34,8 @@ Lua files: it remains a single executable.
 This is the approach @leafo takes with the MoonScript interpreter,
 if my memory serves me right.
 
-Proof of Concept
-----------------
+Status
+------
 
 Here is a PoC script that implements it:
 
