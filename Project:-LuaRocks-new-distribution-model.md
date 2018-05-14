@@ -20,19 +20,13 @@ Pain point to fix
 Proposed approach
 -----------------
 
-A radical one: building all of LuaRocks into one big `luarocks`/`luarocks.exe`
-executable (including main program, all modules and the Lua interpreter).
-
-Eventually, we'll also be able to depend on LuaFileSystem by bundling it,
-and we'll be able to split the LuaRocks codebase in separete parts
-(luarocks.fs is a great candidate, and it could also be greatly simplified)
-and bundle them and maintain them separately from the LuaRocks core.
-
-The single executable is not an "installer" that expands into several
-Lua files: it remains a single executable.
-
-This is the approach @leafo takes with the MoonScript interpreter,
-if my memory serves me right.
+* building all of LuaRocks into one big `luarocks`/`luarocks.exe` executable (including main program, all modules and the Lua interpreter).
+  * Eventually, we'll also be able to depend on LuaFileSystem by bundling it, and we'll be able to split the LuaRocks codebase in separete parts (`luarocks.fs` is a great candidate, and it could also be greatly simplified) and bundle them and maintain them separately from the LuaRocks core.
+  * The single executable is not an "installer" that expands into several Lua files: it remains a single executable.
+  * This is the approach @leafo takes with the MoonScript interpreter, if my memory serves me right.
+* support adding add extra commands to LuaRocks
+  * At startup, LuaRocks will scan each directory of the `package.path` for files named `luarocks/cmd/*.lua`
+  * for better discoverability, some known-but-not-yet-installed extra commands could be listed by `luarocks help` by default and be automatically installed on first use
 
 Status
 ------
