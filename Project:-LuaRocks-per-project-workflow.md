@@ -26,6 +26,9 @@ Proposed approach
     * creating `lua` and `luarocks` launcher scripts in the current directory that are hardcoded to use the project tree
   * Option 2:
     * adding a `luarocks exec` command (in the style of [`bundle exec`](https://bundler.io/man/bundle-exec.1.html) which runs a command using LuaRocks's own [bundled interpreter](https://github.com/luarocks/luarocks/wiki/Project:-LuaRocks-new-distribution-model) and is `.luarocks`-aware
+* Current multi-tree support remains available
+  * Users who have the existing workflow in place won't need to change
+  * With the current existence of `~/.luarocks` in the `$HOME` directory, this means that LuaRocks will effectively become "`--local`-by-default"
 
 Status
 ------
@@ -37,3 +40,9 @@ Open Questions
 
 * With Option 2, how do you use a different Lua interpreter (e.g. to test different Lua versions)
   * `luarocks-5.1`, `luarocks-5.2`, `luarocks-5.3`, `luarocks-jit2.1`, etc. binaries?
+
+* Where will the Lua modules themselves live? Inside `.luarocks` (this is compatible with the current `~/.luarocks` or in a new `lua_modules` directory (copying npm)
+  * `lua_modules` has better visibility (and familiarity for those used to npm); users will be able to inspect rocks more easily; `.luarocks` would be for config files, caches and other "hidden" things
+    * inside `lua_modules`, a regular version rocks tree should exist: e.g. `lua_modules/share/lua/5.3/foo.lua`
+  * using a rocks tree inside `.luarocks` itself should be supported too, for compatibility with `~/.luarocks`
+    * maybe it should be always the default when in `$HOME`, to avoid `$HOME/lua_modules`?
