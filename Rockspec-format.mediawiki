@@ -26,7 +26,7 @@ Dependencies are represented in LuaRocks through strings with a package name fol
 == Build rules ==
 
 * '''source''' (table, mandatory field) - Contains information on how to fetch sources to build this rock. Supports [[Platform overrides|per-platform overrides]].
-** '''source.url''' (string, mandatory field) - the URL of the package source archive. Examples: "http://github.com/downloads/keplerproject/wsapi/wsapi-1.3.4.tar.gz", "git://github.com/keplerproject/wsapi.git"
+** '''source.url''' (string, mandatory field) - the URL of the package source archive. Examples: "http://github.com/downloads/keplerproject/wsapi/wsapi-1.3.4.tar.gz", "git://github.com/keplerproject/wsapi.git". Note that this field is ignored when running [[make|luarocks make]], which uses the sources from your current directory instead.
 ** '''source.md5''' (string) - the MD5 sum for the source archive. Example: "9ca22fd9f9413b54802d3d40b38c4e5c"
 ** '''source.file''' (string) - the filename of the source archive. Can be omitted if it can be inferred from the '''source.url''' field. Example: "luasocket-2.0.1.tar.gz"
 ** '''source.dir''' (string) - the name of the directory created when the source archive is unpacked. Can be omitted if it can be inferred from the '''source.file''' field. Example: "luasocket-2.0.1"
