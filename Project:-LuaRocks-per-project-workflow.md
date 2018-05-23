@@ -13,8 +13,7 @@ Pain point to fix
 Proposed approach
 -----------------
 
-* a git-style `.luarocks` directory: if a `.luarocks` directory is found in the current directory
-  (or any directories above it), it will become the "project root" directory
+* a git-style `.luarocks` directory: if `.luarocks` and `lua_modules` directories are found in the current directory (or any directories above it), it will become the "project root" directory
 * a new command, `luarocks init` sets up a project:
   * creates a `.luarocks` directory in the current directory
   * writes a template `rockspec` file if none exists
@@ -30,7 +29,7 @@ Proposed approach
   * `luarocks make` is then deprecated?
 * Current multi-tree support remains available
   * Users who have the existing workflow in place won't need to change
-  * With the current existence of `~/.luarocks` in the `$HOME` directory, this means that LuaRocks will effectively become "`--local`-by-default"
+  * `~/.luarocks` in the `$HOME` directory does not qualify as a project directory (if `~/lua_modules` doesn't exist) so this won't change the default behavior of `luarocks` when not using project directories.
 
 Status
 ------
@@ -46,5 +45,3 @@ Open Questions
 * Where will the Lua modules themselves live? Inside `.luarocks` (this is compatible with the current `~/.luarocks` or in a new `lua_modules` directory (copying npm)
   * `lua_modules` has better visibility (and familiarity for those used to npm); users will be able to inspect rocks more easily; `.luarocks` would be for config files, caches and other "hidden" things
     * inside `lua_modules`, a regular version rocks tree should exist: e.g. `lua_modules/share/lua/5.3/foo.lua`
-  * using a rocks tree inside `.luarocks` itself should be supported too, for compatibility with `~/.luarocks`
-    * maybe it should be always the default when in `$HOME`, to avoid `$HOME/lua_modules`?
