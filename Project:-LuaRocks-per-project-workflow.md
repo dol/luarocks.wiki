@@ -24,7 +24,7 @@ Proposed approach
   * Option 1:
     * creating `lua` and `luarocks` launcher scripts in the current directory that are hardcoded to use the project tree
   * Option 2:
-    * adding a `luarocks exec` command (in the style of [`bundle exec`](https://bundler.io/man/bundle-exec.1.html) which runs a command using LuaRocks's own [bundled interpreter](https://github.com/luarocks/luarocks/wiki/Project:-LuaRocks-new-distribution-model) and is `.luarocks`-aware
+    * ~adding a `luarocks exec` command (in the style of [`bundle exec`](https://bundler.io/man/bundle-exec.1.html) which runs a command using LuaRocks's own [bundled interpreter](https://github.com/luarocks/luarocks/wiki/Project:-LuaRocks-new-distribution-model) and is `.luarocks`-aware~
 * `luarocks build` with no arguments acts like `luarocks make`
   * `luarocks make` is then deprecated?
 * Current multi-tree support remains available
