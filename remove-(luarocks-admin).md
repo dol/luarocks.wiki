@@ -1,4 +1,4 @@
-**[[luarocks-admin]] remove** - Add a rock or rockspec to a rocks server.
+**[[luarocks-admin]] remove** - Remove a rock or rockspec from a rocks server.
 
 ## Table of contents
 
