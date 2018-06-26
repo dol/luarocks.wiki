@@ -1,8 +1,10 @@
 The LuaRocks build system for Unix is based on a simple "configure" script and a Makefile. The "configure" script offers some flags that are useful for different models of use of LuaRocks. Run `./configure --help` for details.
 
+Note that if you are running macOS and using [Homebrew](https://brew.sh), installing the `lua` package installs LuaRocks by default, so there is nothing to do!
+
 ## Quick start
 
-To get a default installation of Lua and LuaRocks under /usr/local:
+To get a default installation of Lua and LuaRocks under `/usr/local`:
 
 * Install Lua, using the appropriate methods for your system: for compiling Lua modules written in C you'll need the Lua library and headers (often available as a Lua "development" package in most distributions).
 * Download and unpack the LuaRocks tarball.
