@@ -1,8 +1,4 @@
-The LuaRocks build system is based on a simple "configure" script and a
-Makefile, so the traditional 3-step "configure", "make", "make install"
-process works as expected. The "configure" script offers some flags
-that are useful for different models of use of LuaRocks. Run <tt>./configure --help</tt>
-for details.
+The LuaRocks build system for Unix is based on a simple "configure" script and a Makefile. The "configure" script offers some flags that are useful for different models of use of LuaRocks. Run <tt>./configure --help</tt> for details.
 
 == Quick start ==
 
