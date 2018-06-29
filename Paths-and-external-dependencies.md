@@ -1,8 +1,8 @@
-Many Lua rocks are bindings to C libraries: for example, [luaossl](https://luarocks.org/modules/daurnimator/luaossl) is a binding library to the [OpenSSL](https://openssl.org) library. This means that, in our example, luaossl _depends on_ OpenSSL. But since this is not a regular rock-to-rock dependency (if it were, LuaRocks could solve this by itself), we call this an *external dependency*.
+Many Lua rocks are bindings to C libraries: for example, [luaossl](https://luarocks.org/modules/daurnimator/luaossl) is a binding library to the [OpenSSL](https://openssl.org) library. This means that, in our example, luaossl _depends on_ OpenSSL. But since this is not a regular rock-to-rock dependency (if it were, LuaRocks could solve this by itself), we call this an **external dependency**.
 
 When building a rock with external dependencies, LuaRocks needs to make sure the necessary C libraries and headers are installed, and know where those C libraries are.
 
-== Specifying external dependencies in your rockspecs ==
+## Specifying external dependencies in your rockspecs
 
 When writing a rock with external dependencies, one needs to be careful to avoid the "works on my machine" situation: when you write code that hardcodes the location of external dependencies as they are in your system, but then fails to build in other people's systems. 
 
