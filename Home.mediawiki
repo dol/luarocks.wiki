@@ -4,7 +4,10 @@ This is '''LuaRocks''', the package manager for the Lua programming language.
 
 LuaRocks allows you to install Lua modules as self-contained packages called "[[Types of rocks|rocks]]", which also contain dependency information. LuaRocks supports both local and remote repositories, and multiple local rocks trees.
 
-* '''[[Download]]''' and install LuaRocks on [[Installation instructions for Unix|Unix]] and [[Installation instructions for Windows|Windows]].
+* '''[[Download]]''' and install LuaRocks
+  * [[Installation instructions for Unix|Installing on Unix]] (Linux, BSD, etc.)
+  * [[Installation instructions for macOS|Installing on macOS]]
+  * [[Installation instructions for Windows|Installing on Windows]].
 * '''[[Documentation]]''' is available from this wiki.
 
 LuaRocks is free software and uses the same [[License|license]] as Lua.
