@@ -50,7 +50,7 @@ or entries in the configuration file.
 | `--with-downloader=TOOL` | Which tool to use as a downloader. Valid options are: wget, curl. Default is to auto-detect.
 | `--with-md5-checker=TOOL` | Which tool to use as a download checker. Valid options are: md5sum, openssl. Default is to auto-detect.
 | `--versioned-rocks-dir` | Use a versioned rocks dir, such as $PREFIX/lib/luarocks/rocks-5.1/. Default is to auto-detect the necessity.
-| `--force-config` | Use a single config location. Do not use the $LUAROCKS_CONFIG variable or the user's home directory. Useful to avoid conflicts when LuaRocks is embedded within an application.
+| `--force-config` | Use a single config location. Do not use the $LUAROCKS_CONFIG variable or the user's home directory. Useful for locking down a configuration when [[Embedding in an application|LuaRocks is embedded within an application]].
 
 After installation, a default config file called config.lua will be installed at the directory defined by `--sysconfdir`. For further configuration of LuaRocks paths, see the [[Config file format]].
 
@@ -73,42 +73,6 @@ system database.
 * End-users installing LuaRocks from sources can benefit from
 installing it as a rock, so that they can upgrade to new versions
 later by running `luarocks install luarocks`.
-
-## Making a self-contained installation
-
-Another option is to install LuaRocks in a self-contained manner. This
-is an interesting alternative when shipping an application which uses
-third-party modules. Bundling them as rocks reduces maintenance overhead
-and allows the user to perform updates.
-
-In this scenario, it is not desired to have the user's (or the system's)
-configuration affect the self-contained LuaRocks install, in case the 
-user or the system also have different LuaRocks installations. For this
-reason, the "configure" script allows to hardcode the location of a
-configuration file. For example, the compilation process of a package
-bundling LuaRocks could do something like this:
-
-```bash
-export PREFIX=$HOME/mypackage/
-./configure --prefix=$PREFIX --sysconfdir=$PREFIX/luarocks --force-config
-```
-
-The copy of LuaRocks installed in `$HOME/mypackage/` will ignore
-customization schemes such as the `$LUAROCKS_CONFIG` environment variable
-and will only use `$HOME/mypackage/luarocks/config.lua`.
-
-An interesting option in those cases is for the application to provide
-in its configuration file an URL for their own rocks repository, so they
-can have control over updates to be performed. Continuing the previous
-example, the config.lua file could contain something like this:
-
-```lua
- rocks_servers = {
-    "http://www.luarocks.org/repositories/rocks/"
- }
-```
-
-only with the URL replaced by a rocks tree in your own website.
 
 ## Next steps
 
