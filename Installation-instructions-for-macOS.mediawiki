@@ -2,7 +2,7 @@ LuaRocks is a command-line tool. You can install LuaRocks using one of the third
 
 == Option 1: using Homebrew ==
 
-One option is to use [https://brew.sh Homebrew]. If you don't have it installed, follow its [https://brew.sh installation instructions].
+One option is to use [https://brew.sh Homebrew]. If you don't have it installed, follow its installation instructions.
 
 If you already have it installed, make sure it is up to date so you pick the most recent version of LuaRocks:
 
@@ -14,7 +14,7 @@ and then install Lua - by default Lua comes with LuaRocks. You can install Lua w
 
 == Option 2: installing it manually ==
 
-If you do not wish to use a package management tool to install LuaRocks, you can install it on OS X as you would do in any other Unix system. Download the Unix tarball and then follow the [[Installation instructions for Unix|installation instructions for Unix]] to install it to /usr/local.
+If you do not wish to use a package management tool to install LuaRocks, you can install it on macOS as you would do in any other Unix system. Download the Unix tarball and then follow the [[Installation instructions for Unix|installation instructions for Unix]] to install it to /usr/local.
 
 == Next steps ==
 
