@@ -110,14 +110,6 @@ example, the config.lua file could contain something like this:
 
 only with the URL replaced by a rocks tree in your own website.
 
-## Differently named Lua interpreters (e.g. LuaBinaries)
-
-To use LuaRocks with the LuaBinaries distribution, pass the option
---lua-suffix=5.1 to "configure". This adds the given suffix to the 
-default value of `lua_interpreter` in the configuration file.
-If you want to use an alternative name to the interpreter, you can set
-that variable in your configuration file directly.
-
 ## Next steps
 
 Once LuaRocks is installed, learn more about [[Using LuaRocks|using LuaRocks]].
