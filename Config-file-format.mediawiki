@@ -72,3 +72,4 @@ To test this, add a line '''dump_env()''' to your config file and execute '''lua
 * '''cmake_generator''' (string) - If specified it overrides the default cmake generator. Currently only Makefile-based generators are supported.
 * '''wrap_bin_scripts''' (boolean) - The default value is true: scripts installed at bin/ are launched by a wrapper script that sets path environment variables to ensure Lua modules are found. If set to false, scripts installed at bin/ are copied directly, and no wrappers are generated.
 * '''use_extensions''' (boolean) - If specified, rockspec format verison 1.1 is enabled, adding the deploy.wrap_bin_scripts option to the rockspec format, which acts like the wrap_bin_scripts option above, in a rock by rock basis.
+* '''local_by_default''' (boolean) - If <code>true</code>, the tree in the user's home directory is used as if the command line option <code>--local</code> had been given.
