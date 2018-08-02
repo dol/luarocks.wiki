@@ -1,3 +1,15 @@
+'''Version 3.0.0''' - 12/Mar/2018 - [http://luarocks.org/releases/luarocks-3.0.0.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-3.0.0-win32.zip Windows batch installer]
+
+* New rockspec format
+* New commands, including `luarocks init` for per-project workflows
+* New flags, including `--lua-dir` and `--lua-version` for using
+multiple Lua installs with a single LuaRocks
+* New build system, gearing towards a new distribution model
+* General improvements, including namespaces
+* User-visible changes, including some breaking changes
+* Internal changes
+
 '''Version 2.4.4''' - 12/Mar/2018 - [http://luarocks.org/releases/luarocks-2.4.4.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-2.4.4-win32.zip Windows]
 
