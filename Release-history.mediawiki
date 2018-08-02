@@ -3,8 +3,7 @@
 
 * New rockspec format
 * New commands, including `luarocks init` for per-project workflows
-* New flags, including `--lua-dir` and `--lua-version` for using
-multiple Lua installs with a single LuaRocks
+* New flags, including `--lua-dir` and `--lua-version` for using multiple Lua installs with a single LuaRocks
 * New build system, gearing towards a new distribution model
 * General improvements, including namespaces
 * User-visible changes, including some breaking changes
