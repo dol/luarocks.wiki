@@ -1,4 +1,12 @@
-'''Version 3.0.0''' - 12/Mar/2018 - [http://luarocks.org/releases/luarocks-3.0.0.tar.gz All Unix] - 
+'''Version 3.0.1''' - 14/Aug/2018 - [http://luarocks.org/releases/luarocks-3.0.1.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-3.0.1-windows-32.zip Windows all-in-one executable]
+
+* Numerous bugfixes
+* Store Lua location in config file, so that a user can run `luarocks init --lua-dir=/my/lua/location` and have that location remain active for that project
+* Various improvements to the Unix makefile, including $(DESTDIR) support and an uninstall rule
+* Autodetect FreeBSD-style include paths (/usr/include/lua5x/)
+
+'''Version 3.0.0''' - 25/Jul/2018 - [http://luarocks.org/releases/luarocks-3.0.0.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-3.0.0-win32.zip Windows batch installer]
 
 * New rockspec format
