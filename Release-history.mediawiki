@@ -1,7 +1,8 @@
 '''Version 3.0.2''' - 07/Sep/2018 - [http://luarocks.org/releases/luarocks-3.0.2.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-3.0.2-windows-32.zip Windows all-in-one executable]
 
-* Improvements in luarocks init
+* Improvements in luarocks init, new --reset flag
+* write_rockspec: --lua-version renamed to --lua-versions
 * Improved behavior in module autodetection
 * Bugfixes in luarocks show
 * Fix upgrade/downgrade when a single rock has clashing module filenames
