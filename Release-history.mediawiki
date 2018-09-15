@@ -1,3 +1,8 @@
+'''Version 3.0.3''' - 15/Sep/2018 - [http://luarocks.org/releases/luarocks-3.0.3.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-3.0.3-windows-32.zip Windows all-in-one executable]
+
+* Minor bugfixes
+
 '''Version 3.0.2''' - 07/Sep/2018 - [http://luarocks.org/releases/luarocks-3.0.2.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-3.0.2-windows-32.zip Windows all-in-one executable]
 
