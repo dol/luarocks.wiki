@@ -1,3 +1,10 @@
+'''Version 3.0.4''' - 30/Oct/2018 - [http://luarocks.org/releases/luarocks-3.0.4.tar.gz All Unix] - 
+[http://luarocks.org/releases/luarocks-3.0.4-windows-32.zip Windows all-in-one executable]
+
+* Fork-free platform detection at startup
+* Improved detection of the default rockspec in commands such as `luarocks test`
+* Various minor bugfixes
+
 '''Version 3.0.3''' - 15/Sep/2018 - [http://luarocks.org/releases/luarocks-3.0.3.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-3.0.3-windows-32.zip Windows all-in-one executable]
 
