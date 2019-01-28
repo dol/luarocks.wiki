@@ -1,4 +1,4 @@
-First of all, get the [http://luarocks.github.io/luarocks/releases latest all-in-one Windows binary here].
+First of all, get the [http://luarocks.github.io/luarocks/releases latest win32.zip file here].
 
 The LuaRocks package for Windows is an all-in-one package which includes
 everything you need to run LuaRocks, including helper binaries and a
