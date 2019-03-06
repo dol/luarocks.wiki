@@ -6,6 +6,38 @@ Note that if you are running macOS and using [Homebrew](https://brew.sh), instal
 
 ## Quick start
 
+#### 1.Ubuntu/Debian user
+To get a default installation of Lua and LuaRocks under `/usr/local`:
+
+* First, ensure that you have development tools installed on your system, otherwise run the command below to install them.
+``` 
+ -$ sudo apt install build-essential libreadline-dev.
+ ```
+
+* Then to build and install Lua, run the following commands to download the package tar ball, extract, build and install it.
+
+```
+-$ curl -R -O http://www.lua.org/ftp/lua-5.3.4.tar.gz.
+-$ tar -zxf lua-5.3.4.tar.gz.
+-$ cd lua-5.3.4.
+-$ make linux test.
+-$ sudo make install.
+```
+now Lua is installed.
+
+* Download and unpack the LuaRocks tarball using following commands.
+```
+-$ wget https://luarocks.org/releases/luarocks-3.0.4.tar.gz.
+-$ tar zxpf luarocks-3.0.4.tar.gz.
+-$ cd luarocks-3.0.4.
+```
+* Run `./configure`. (This will attempt to detect your installation of Lua. If you get any error messages, see the section "Customizing your settings", below.)
+* Run `make build`.
+* As superuser, run `make install`.
+
+For more information and installation options, read on!
+
+#### 2. Other users
 To get a default installation of Lua and LuaRocks under `/usr/local`:
 
 * Install Lua, using the appropriate methods for your system: for compiling Lua modules written in C you'll need the Lua library and headers (often available as a Lua "development" package in most distributions).
@@ -15,6 +47,8 @@ To get a default installation of Lua and LuaRocks under `/usr/local`:
 * As superuser, run `make install`.
 
 For more information and installation options, read on!
+
+
 
 ## The default settings
 
