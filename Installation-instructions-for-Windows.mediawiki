@@ -8,7 +8,7 @@ one installed, see below.)
 The package includes an installer script, <tt>INSTALL.BAT</tt>, which provides
 a number of options for customizing your installation. Run <tt>INSTALL /?</tt>
 for details.
-
+* If you using <a href="https://www.cygwin.com/">Cygwin</a> then go through [[Installation-instructions-for-Unix |https://github.com/luarocks/luarocks/wiki/Installation-instructions-for-Unix]].
 == The default settings ==
 
 The default settings are suitable for installing LuaRocks globally
