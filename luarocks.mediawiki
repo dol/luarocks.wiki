@@ -49,6 +49,8 @@ How to handle the list of rocks servers given in the rocks_servers array in the 
 |-
 | [[list]]    || Lists currently installed rocks.
 |-
+| [[config]]  || Query and set the LuaRocks configuration.
+|-
 | [[make]]    || Compile package in current directory using a rockspec and install it.
 |-
 | [[new_version]] || Auto-write a rockspec for a new version of a rock.
