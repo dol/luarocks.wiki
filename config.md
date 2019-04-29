@@ -1,4 +1,4 @@
-	/Users/hisham/projects/luarocks/src/bin/luarocks config - Query information about the LuaRocks configuration.
+	luarocks config - Query information about the LuaRocks configuration.
 
 	luarocks config (<key> | <key> <value> --scope=<scope> | <key> --unset --scope=<scope> | )
 
