@@ -1,10 +1,7 @@
-NAME
 	/Users/hisham/projects/luarocks/src/bin/luarocks config - Query information about the LuaRocks configuration.
 
-SYNOPSIS
 	luarocks config (<key> | <key> <value> --scope=<scope> | <key> --unset --scope=<scope> | )
 
-DESCRIPTION
 	* When given a configuration key, it prints the value of that key
 	   according to the currently active configuration (taking into account
 	   all config files and any command-line flags passed)
