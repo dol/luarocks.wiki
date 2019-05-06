@@ -11,7 +11,7 @@
 * do not complain if home cache cannot be created (use temp dir instead)
 * caching improvements for increased performance
 * project-based workflow: if ./.luarocks/config-5.x.lua exists, assume Lua 5.x
-install, pack, build, make: new flags --sign and --verify (using GPG)
+* install, pack, build, make: new flags --sign and --verify (using GPG)
 * install: new flag --no-doc
 * Improve Lua paths auto-detection
 * Various bugfixes
