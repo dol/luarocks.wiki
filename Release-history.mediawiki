@@ -1,3 +1,6 @@
+'''Version 3.1.1''' - 06/May/2019 - [http://luarocks.org/releases/luarocks-3.1.1.tar.gz All Unix] -
+[http://luarocks.org/releases/luarocks-3.1.1-windows-32.zip Windows all-in-one executable]
+
 '''Version 3.1.0''' - 30/Apr/2019 - [http://luarocks.org/releases/luarocks-3.1.0.tar.gz All Unix] - 
 [http://luarocks.org/releases/luarocks-3.1.0-windows-32.zip Windows all-in-one executable]
 
