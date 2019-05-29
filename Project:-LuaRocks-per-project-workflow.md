@@ -2,8 +2,6 @@
 LuaRocks per-project workflow
 =============================
 
-_This article is obsolete. The feature described exists in LuaRocks >=3.X_
-
 Pain point to fix
 -----------------
 
