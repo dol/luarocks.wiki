@@ -27,9 +27,9 @@ now Lua is installed.
 
 * Download and unpack the LuaRocks tarball using following commands.  (We use version 3.1.2 in the example below; a previous stable version that was used in an earlier example is is 3.0.4.)
 ```
--$ wget https://luarocks.org/releases/luarocks-3.1.2.tar.gz
--$ tar zxpf luarocks-3.1.2.tar.gz
--$ cd luarocks-3.1.2
+-$ wget https://luarocks.org/releases/luarocks-3.1.3.tar.gz
+-$ tar zxpf luarocks-3.1.3.tar.gz
+-$ cd luarocks-3.1.3
 ```
 * Run `./configure`. (This will attempt to detect your installation of Lua. If you get any error messages, see the section "Customizing your settings", below.)
 * Run `make build`.
