@@ -1,7 +1,3 @@
-'''Version ''' - 28/Aug/2019 - [http://luarocks.org/releases/luarocks-.tar.gz All Unix] -
-[http://luarocks.org/releases/luarocks--windows-32.zip Windows all-in-one executable] -
-[http://luarocks.github.io/luarocks/releases other files]
-
 '''Version 3.2.0''' - 28/Aug/2019 - [http://luarocks.org/releases/luarocks-3.2.0.tar.gz All Unix] -
 [http://luarocks.org/releases/luarocks-3.2.0-windows-32.zip Windows all-in-one executable] - [https://luarocks.github.io/luarocks/releases other files]
 
