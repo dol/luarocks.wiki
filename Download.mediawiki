@@ -1,6 +1,6 @@
 == Downloading ==
 
-Download LuaRocks [https://luarocks.github.io/luarocks/releases here].
+Download LuaRocks [[Release history|here]].
 
 The current stable release is '''3.2.0''': see the [[Release history|release history]].
 
