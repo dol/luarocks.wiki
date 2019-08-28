@@ -1,5 +1,5 @@
 '''Version 3.2.0''' - 28/Aug/2019 - [http://luarocks.org/releases/luarocks-3.2.0.tar.gz All Unix] -
-[http://luarocks.org/releases/luarocks-3.2.0-windows-32.zip Windows all-in-one executable]
+[http://luarocks.org/releases/luarocks-3.2.0-windows-32.zip Windows all-in-one executable] - [https://luarocks.github.io/luarocks/releases other files]
 
 * Bugfix: luarocks path does not change the order of pre-existing path items when prepending or appending to path variables
 * Bugfix: fix directory detection on the Mac
