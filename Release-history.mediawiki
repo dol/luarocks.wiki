@@ -1,19 +1,16 @@
 '''Version 3.2.0''' - 28/Aug/2019 - [http://luarocks.org/releases/luarocks-3.2.0.tar.gz All Unix] -
 [http://luarocks.org/releases/luarocks-3.2.0-windows-32.zip Windows all-in-one executable]
 
-* Bugfix: luarocks path does not change the order of pre-existing path
-items when prepending or appending to path variables
+* Bugfix: luarocks path does not change the order of pre-existing path items when prepending or appending to path variables
 * Bugfix: fix directory detection on the Mac
-* When building with --force-config, LuaRocks now never uses the
-"project" directory, but only the forced configuration
+* When building with --force-config, LuaRocks now never uses the "project" directory, but only the forced configuration
 * Lua libdir is now only checked for commands/platforms that really
 need to link Lua explicitly
 * LuaJIT is now detected dynamically
 * RaptorJIT is now detected as a LuaJIT variant
 * Improvements in Lua autodetection at runtime
 * luarocks new_version: new option --dir
-* luarocks which: report modules found via package.path and
-package.cpath as well
+* luarocks which: report modules found via package.path and package.cpath as well
 * install.bat: Improved detection for Visual Studio 2017 and higher
 * Bundled LuaSec in all-in-one binary bumped to version 0.8.1
 
