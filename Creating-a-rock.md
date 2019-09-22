@@ -95,7 +95,7 @@ build = {
       -- paths for external dependencies.
       date = {
          sources = {"src/date.c", "src/cali_date.c", "src/arab_date.c"},
-         defines = {"MAX_DATES_PER_MEAL=50"}
+         defines = {"MAX_DATES_PER_MEAL=50"},
          libraries = {"date"},
          incdirs = {"$(LIBDATE_INCDIR)"},
          libdirs = {"$(LIBDATE_LIBDIR)"}
