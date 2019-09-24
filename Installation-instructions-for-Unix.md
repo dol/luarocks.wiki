@@ -25,11 +25,11 @@ To get a default installation of Lua and LuaRocks under `/usr/local`:
 ```
 now Lua is installed.
 
-* Download and unpack the LuaRocks tarball using following commands.  (We use version 3.1.3 here; a previous "long term stable" version was 3.0.4.)
+* Download and unpack the LuaRocks tarball using following commands.
 ```
--$ wget https://luarocks.org/releases/luarocks-3.2.0.tar.gz
--$ tar zxpf luarocks-3.2.0.tar.gz
--$ cd luarocks-3.2.0
+-$ wget https://luarocks.org/releases/luarocks-3.2.1.tar.gz
+-$ tar zxpf luarocks-3.2.1.tar.gz
+-$ cd luarocks-3.2.1
 ```
 * Run `./configure`. (This will attempt to detect your installation of Lua. If you get any error messages, see the section "Customizing your settings", below.)
 * Run `make build`.
