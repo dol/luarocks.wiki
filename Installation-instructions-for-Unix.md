@@ -2,8 +2,6 @@ First of all, get the [latest ".tar.gz" package here](http://luarocks.github.io/
 
 The LuaRocks build system for Unix is based on a simple "configure" script and a Makefile. The "configure" script offers some flags that are useful for different models of use of LuaRocks. Run `./configure --help` for details.
 
-Note that if you are running macOS and using [Homebrew](https://brew.sh), installing the `lua` package installs LuaRocks by default, so there is nothing to do!
-
 ## Quick start
 
 #### 1.Ubuntu/Debian user
