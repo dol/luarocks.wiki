@@ -8,9 +8,9 @@ everything you need to launch LuaRocks, including helper binaries and a
 Lua interpreter. (You can use your own Lua interpreter if you already have
 one installed, see below.)
 
-*Important:* To compile many Lua packages, you will also need a C compiler.
+<b>Important:</b> To compile many Lua packages, you will also need a C compiler.
 The installer batch file included in the all-in-one package attempts to detect
-if you have Microsoft Visual Studio or Mingw (Minimalistic GNU C for Windows).
+if you have Microsoft Visual Studio or [https://mingw.org Mingw] (Minimalistic GNU for Windows, which includes GCC).
 
 The installer script, <tt>INSTALL.BAT</tt>, provides a number of options for
 customizing your installation. Run <tt>INSTALL /?</tt> for details.
