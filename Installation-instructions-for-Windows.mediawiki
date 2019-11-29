@@ -1,17 +1,27 @@
 There are two packages for Windows:
 
 * if you already have a Lua installation, the <b>single binary</b> package which you can use: get the [http://luarocks.github.io/luarocks/releases latest windows-32.zip file here], unpack it and you'll have a <tt>luarocks.exe</tt> ready to use. 
-* we alrso provide an all-in-one package which includes Lua 5.1 and LuaRocks in source format; get the [http://luarocks.github.io/luarocks/releases latest win32.zip file here]. The instructions below are about this package.
+* we also provide an all-in-one package which includes Lua 5.1 and LuaRocks in source format; get the [http://luarocks.github.io/luarocks/releases latest win32.zip file here]. The instructions below are about this package.
 
-The LuaRocks package for Windows is an all-in-one package which includes
-everything you need to run LuaRocks, including helper binaries and a
+This page refers to the second method. The all-in-one package includes
+everything you need to launch LuaRocks, including helper binaries and a
 Lua interpreter. (You can use your own Lua interpreter if you already have
 one installed, see below.)
 
-The package includes an installer script, <tt>INSTALL.BAT</tt>, which provides
-a number of options for customizing your installation. Run <tt>INSTALL /?</tt>
-for details.
+*Important:* To compile many Lua packages, you will also need a C compiler.
+The installer batch file included in the all-in-one package attempts to detect
+if you have Microsoft Visual Studio or Mingw (Minimalistic GNU C for Windows).
+
+The installer script, <tt>INSTALL.BAT</tt>, provides a number of options for
+customizing your installation. Run <tt>INSTALL /?</tt> for details.
+
+Run `INSTALL.BAT` it from a Command Prompt window. If you will be using it
+with Microsoft Visual Studio, it is recommended to use LuaRocks with the
+Visual Studio Command Prompt, where all environment variables for using the
+MSVC compiler, `cl`, are set.
+
 * If you using <a href="https://www.cygwin.com/">Cygwin</a> then go through [[Installation-instructions-for-Unix |https://github.com/luarocks/luarocks/wiki/Installation-instructions-for-Unix]].
+
 == The default settings ==
 
 The default settings are suitable for installing LuaRocks globally
