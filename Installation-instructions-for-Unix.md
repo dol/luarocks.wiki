@@ -1,6 +1,6 @@
 First of all, get the [latest ".tar.gz" package here](http://luarocks.github.io/luarocks/releases).
 
-The LuaRocks build system for Unix is based on a simple "configure" script and a Makefile. The "configure" script offers some flags that are useful for different models of use of LuaRocks. Run `./configure --help` for details.
+The LuaRocks build system for Unix is based on a simple "configure" script and a Makefile. The "configure" script offers some flags that are useful for different models of use of LuaRocks. Run `./configure --help` for details.gfhrnxrjnyjxjhv jgyxrftu
 
 ## Quick start
 
