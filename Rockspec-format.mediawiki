@@ -26,7 +26,24 @@ Dependencies are represented in LuaRocks through strings with a package name fol
 == Build rules ==
 
 * '''source''' (table, mandatory field) - Contains information on how to fetch sources to build this rock. Supports [[Platform overrides|per-platform overrides]].
-** '''source.url''' (string, mandatory field) - the URL of the package source archive. Examples: "http://github.com/downloads/keplerproject/wsapi/wsapi-1.3.4.tar.gz", "git://github.com/keplerproject/wsapi.git". Note that this field is ignored when running [[make|luarocks make]], which uses the sources from your current directory instead.
+** '''source.url''' (string, mandatory field) - the URL of the package source archive. Examples: "http://github.com/downloads/keplerproject/wsapi/wsapi-1.3.4.tar.gz", "git://github.com/keplerproject/wsapi.git". Note that this field is ignored when running [[make|luarocks make]], which uses the sources from your current directory instead. Different protocols are supported:
+*** '''cvs://''' - for the CVS source control manager
+*** '''file://''' - for URLs in the local filesystem (note that for Unix paths, the root slash is the third slash, resulting in paths like <tt>"file:///full/path/filename"</tt>
+*** '''ftp://''' - for FTP URLs
+*** '''git://''' - for the Git source control manager
+*** '''git+file://''' - for the Git source control manager when using repositories that need file:// URLs
+*** '''git+http://''' - for the Git source control manager when using repositories that need http:// URLs
+*** '''git+https://''' - for the Git source control manager when using repositories that need https:// URLs
+*** '''git+ssh://''' - for the Git source control manager when using repositories that need SSH login, such as <tt>git@example.com/myrepo</tt>
+*** '''hg://''' - for the Mercurial source control manager
+*** '''hg+http://''' - for the Mercurial source control manager using repositories that need http:// URLs
+*** '''hg+https://''' - for the Mercurial source control manager using repositories that need https:// URLs
+*** '''hg+ssh://''' - for the Mercurial source control manager using repositories that need SSH login
+*** '''http://''' - for HTTP URLs
+*** '''https://''' - for HTTPS URLs
+*** '''hg://''' - for the Mercurial source control manager
+*** '''sscm://''' - for the SurroundSCM source control manager
+*** '''svn://''' - for the Subversion source control manager
 ** '''source.md5''' (string) - the MD5 sum for the source archive. Example: "9ca22fd9f9413b54802d3d40b38c4e5c"
 ** '''source.file''' (string) - the filename of the source archive. Can be omitted if it can be inferred from the '''source.url''' field. Example: "luasocket-2.0.1.tar.gz"
 ** '''source.dir''' (string) - the name of the directory created when the source archive is unpacked. Can be omitted if it can be inferred from the '''source.file''' field. Example: "luasocket-2.0.1"
