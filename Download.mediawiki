@@ -1,9 +1,9 @@
 == Downloading ==
 
-Latest release: '''LuaRocks 3.3.0''' - '28/Jan/2020'
-* [http://luarocks.org/releases/luarocks-3.3.0.tar.gz Tarball for Unix]
-* [http://luarocks.org/releases/luarocks-3.3.0-windows-32.zip Windows all-in-one executable (32-bit)]
-* [http://luarocks.org/releases/luarocks-3.3.0-windows-64.zip Windows all-in-one executable (64-bit)]
+Latest release: '''LuaRocks 3.3.1''' - '07/Feb/2020'
+* [http://luarocks.org/releases/luarocks-3.3.1.tar.gz Tarball for Unix]
+* [http://luarocks.org/releases/luarocks-3.3.1-windows-32.zip Windows all-in-one executable (32-bit)]
+* [http://luarocks.org/releases/luarocks-3.3.1-windows-64.zip Windows all-in-one executable (64-bit)]
 * [https://luarocks.github.io/luarocks/releases other files]
 
 For release notes and older versions, see the [[Release history|release history]].
