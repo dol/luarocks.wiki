@@ -30,7 +30,7 @@ now Lua is installed.
 -$ cd luarocks-3.3.1
 ```
 * Run `./configure`. (This will attempt to detect your installation of Lua. If you get any error messages, see the section "Customizing your settings", below.)
-* Run `make build`.
+* Run `make`.
 * As superuser, run `make install`.
 
 For more information and installation options, read on!
@@ -41,7 +41,7 @@ To get a default installation of Lua and LuaRocks under `/usr/local`:
 * Install Lua, using the appropriate methods for your system: for compiling Lua modules written in C you'll need the Lua library and headers (often available as a Lua "development" package in most distributions).
 * Download and unpack the LuaRocks tarball.
 * Run `./configure`. (This will attempt to detect your installation of Lua. If you get any error messages, see the section "Customizing your settings", below.)
-* Run `make build`.
+* Run `make`.
 * As superuser, run `make install`.
 
 For more information and installation options, read on!
@@ -121,26 +121,6 @@ For specialized uses of LuaRocks:
 ```
 
 After installation, a default config file called config.lua will be installed at the directory defined by `--sysconfdir`. For further configuration of LuaRocks paths, see the [[Config file format]].
-
-## Installing LuaRocks as a rock
-
-The "Quick Start" option above installs LuaRocks as a regular system
-package, under `/usr/local`. Alternatively, LuaRocks can install itself
-as a rock: instead of `make build` and `sudo make install`, just run
-`make bootstrap` (this builds and installs LuaRocks, so there is no
-second `make install` step).
-
-Two installation options are provided because they are useful for
-different scenarios:
-
-* Linux distribution mantainers will usually package LuaRocks as
-a regular package (i.e. not as a rock), so that the system package
-manager takes control of the installed files that comprise LuaRocks,
-and LuaRocks doesn't modify files that are being tracked by the
-system database.
-* End-users installing LuaRocks from sources can benefit from
-installing it as a rock, so that they can upgrade to new versions
-later by running `luarocks install luarocks`.
 
 ## Next steps
 
