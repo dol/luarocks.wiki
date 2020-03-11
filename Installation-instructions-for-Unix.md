@@ -67,22 +67,58 @@ may then add these directories to their `$PATH` variable.
 ## Customizing your settings
 
 All paths described above can be overridden with flags in the `configure` script,
-or entries in the configuration file.
+or entries in the configuration file. These are the supported flags, as presented
+by the `--help` option:
 
-| Flag | Desciption |
-|---|---|
-| `--prefix=DIR` | Prefix where LuaRocks should be installed. Default is /usr/local
-| `--sysconfdir=DIR` | Location where the config file should be installed. Default is $PREFIX/etc/luarocks
-| `--rocks-tree=FILE` | Root of the local tree of installed rocks. Default is $PREFIX/lib/luarocks
-| `--lua-suffix=SUFFIX` | Versioning suffix to use in Lua filenames. Default is "" (lua...)
-| `--lua-version=VERSION` | Use specific Lua version: 5.1 or 5.2. Default is "5.1"
-| `--with-lua=PREFIX` | Use Lua from given prefix. Default is /usr
-| `--with-lua-include=DIR` | You can also specify Lua's includes dir. Default is $LUA_DIR/include
-| `--with-lua-lib=DIR` | You can also specify Lua's libraries dir. Default is $LUA_DIR/lib
-| `--with-downloader=TOOL` | Which tool to use as a downloader. Valid options are: wget, curl. Default is to auto-detect.
-| `--with-md5-checker=TOOL` | Which tool to use as a download checker. Valid options are: md5sum, openssl. Default is to auto-detect.
-| `--versioned-rocks-dir` | Use a versioned rocks dir, such as $PREFIX/lib/luarocks/rocks-5.1/. Default is to auto-detect the necessity.
-| `--force-config` | Use a single config location. Do not use the $LUAROCKS_CONFIG variable or the user's home directory. Useful for locking down a configuration when [[Embedding in an application|LuaRocks is embedded within an application]].
+```
+Installation directories:
+  --prefix=PREFIX              Directory where LuaRocks should be installed
+                               [/usr/local]
+
+By default, `make install' will install all the files in `/usr/local',
+`/usr/local/lib' etc.  You can specify an installation prefix other than
+`/usr/local/' using `--prefix', for instance `--prefix=$HOME'.
+
+For better control, use the options below.
+
+Fine tuning of the installation directories:
+  --sysconfdir=SYSCONFDIR      Directory for single-machine config [PREFIX/etc]
+
+Where to install files provided by rocks:
+  --rocks-tree=DIR             Root of the local tree of installed rocks.
+                               To make files installed in this location
+                               accessible to Lua and your $PATH, see
+                               "luarocks path --help" after installation.
+                               Avoid using paths controlled by your
+                               system's package manager, such as /usr.
+                               - Default is [PREFIX]
+
+Where is your Lua interpreter:
+  --lua-version=VERSION        Use specific Lua version: 5.1, 5.2, 5.3, or 5.4
+                               - Default is auto-detected.
+  --with-lua-bin=LUA_BINDIR    Location of your Lua binar(y/ies).
+                               - Default is the directory of the
+                               auto-detected Lua interpreter,
+                               (or DIR/bin if --with-lua is used)
+  --with-lua=LUA_DIR           Use Lua from given directory. [LUA_BINDIR/..]
+  --with-lua-include=DIR       Lua's includes dir. [LUA_DIR/include]
+  --with-lua-lib=DIR           Lua's libraries dir. [LUA_DIR/lib]
+  --with-lua-interpreter=NAME  Lua interpreter name.
+                               - Default is to auto-detected
+
+For specialized uses of LuaRocks:
+  --force-config               Force using a single config location.
+                               Do not honor the $LUAROCKS_CONFIG_5_x
+                               or $LUAROCKS_CONFIG environment
+                               variable or the user's local config.
+                               Useful to avoid conflicts when LuaRocks
+                               is embedded within an application.
+  --disable-incdir-check       If you do not wish to use "luarocks build",
+                               (e.g. when only deploying binary packages)
+                               you do not need lua.h installed. This flag
+                               skips the check for lua.h in "configure".
+
+```
 
 After installation, a default config file called config.lua will be installed at the directory defined by `--sysconfdir`. For further configuration of LuaRocks paths, see the [[Config file format]].
 
