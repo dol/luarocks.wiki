@@ -3,6 +3,11 @@
 [http://luarocks.org/releases/luarocks-3.3.1-windows-64.zip Windows all-in-one executable (64-bit)] -
 [http://luarocks.github.io/luarocks/releases other files]
 
+* Fix downgrades of rocks containing directories: stop it
+  from creating spurious 0-byte files where directories have been
+* Fix error message when attempting to copy a file that is missing
+* Detect OpenBSD-specific dependency paths
+
 '''Version 3.3.0''' - 28/Jan/2020 - [http://luarocks.org/releases/luarocks-3.3.0.tar.gz All Unix] -
 [http://luarocks.org/releases/luarocks-3.3.0-windows-32.zip Windows all-in-one executable] -
 [http://luarocks.github.io/luarocks/releases other files]
