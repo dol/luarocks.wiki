@@ -15,9 +15,9 @@ To get a default installation of Lua and LuaRocks under `/usr/local`:
 * Then to build and install Lua, run the following commands to download the package tar ball, extract, build and install it.
 
 ```
--$ curl -R -O http://www.lua.org/ftp/lua-5.3.4.tar.gz
--$ tar -zxf lua-5.3.4.tar.gz
--$ cd lua-5.3.4
+-$ curl -R -O http://www.lua.org/ftp/lua-5.3.5.tar.gz
+-$ tar -zxf lua-5.3.5.tar.gz
+-$ cd lua-5.3.5
 -$ make linux test
 -$ sudo make install
 ```
