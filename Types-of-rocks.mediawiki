@@ -1,6 +1,6 @@
 A '''rock''' is a bundle containing a specification file (called a "rockspec") and files providing Lua modules.
 
-A '''[[Rockspec format|rockspec]]''' is a Lua file contaning a series of assignments to variables that provide various information about the rock, such as description metadata, dependency relations and build rules. Rocks are created from rockspecs.
+A '''[[Rockspec format|rockspec]]''' is a Lua file containing a series of assignments to variables that provide various information about the rock, such as description metadata, dependency relations and build rules. Rocks are created from rockspecs.
 
 When packed, a rock is an archive file in ZIP format, with the .rock filename extension. When installed, a rock is unpacked into a directory in the local rocks repository.
 
