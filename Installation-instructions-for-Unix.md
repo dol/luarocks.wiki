@@ -36,10 +36,12 @@ now Lua is installed.
 For more information and installation options, read on!
 
 #### 2. Other users
-To get a default installation of Lua and LuaRocks under `/usr/local`:
+
 ``` 
  -$ sudo yum install libtermcap-devel ncurses-devel libevent-devel readline-devel
  ```
+
+To get a default installation of Lua and LuaRocks under `/usr/local`:
 
 * Install Lua, using the appropriate methods for your system: for compiling Lua modules written in C you'll need the Lua library and headers (often available as a Lua "development" package in most distributions).
 * Download and unpack the LuaRocks tarball.
