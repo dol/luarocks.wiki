@@ -28,6 +28,10 @@ In other words, the value "foo" you see in the external_dependencies.FOO.library
 
 When performing external dependency checks during installation (as opposed to build) of rocks, static libraries and headers are not searched. The '''runtime_external_deps_patterns''' table is used instead.
 
+Since 3.4.0, the variable DEPS_DIR which doesn't depend on the name FOO, could also used, like this:
+
+   luarocks install my_rockspec_using_foo-1.0-1.rockspec DEPS_DIR=/home/joeuser/foo/lib
+
 == When filenames don't match ==
 
 If the pattern system is not enough to hide platform differences, you can always resort to [[Platform overrides|per-platform overrides]]. For example:
