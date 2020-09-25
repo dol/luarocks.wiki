@@ -1,3 +1,9 @@
+'''Version 3.4.0''' - 25/Sep/2020 - [http://luarocks.org/releases/luarocks-3.4.0.tar.gz Source tarball for Unix] -
+[http://luarocks.org/releases/luarocks-3.4.0-windows-32.zip Windows binary (32-bit)] -
+[http://luarocks.org/releases/luarocks-3.4.0-windows-64.zip Windows binary (64-bit)] -
+[http://luarocks.org/releases/luarocks-3.4.0-linux-x86_64.zip Linux binary (x86_64)] -
+[http://luarocks.github.io/luarocks/releases other files]
+
 '''Version 3.3.1''' - 07/Feb/2020 - [http://luarocks.org/releases/luarocks-3.3.1.tar.gz All Unix] -
 [http://luarocks.org/releases/luarocks-3.3.1-windows-32.zip Windows all-in-one executable (32-bit)] -
 [http://luarocks.org/releases/luarocks-3.3.1-windows-64.zip Windows all-in-one executable (64-bit)] -
