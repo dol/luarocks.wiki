@@ -20,6 +20,7 @@ The sections below provide more comprehensive information for creating your own 
 * [[Recommended practices for Makefiles]] - things Lua module authors can do to their Makefiles to improve portability and ease of packaging.
 * [[Creating a Makefile that plays nice with LuaRocks]] - like the above, but in tutorial form.
 * [[Creating LuaRocks with GNU autotools]] - some pointers to automating the creation of LuaRocks for your GNU autotools-based projects
+* [[Pinning versions with a lock file]] - how to get more deterministic builds through the use of a lock file
 
 == Concepts ==
 
