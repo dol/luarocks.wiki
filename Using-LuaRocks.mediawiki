@@ -65,7 +65,7 @@ LuaRocks offers a semi-automated way to do this. If you type the following comma
 
 ...it will print commands suitable for your platform for setting up your environment. On typical Unix terminal environments, you can type this:
 
-  eval $(luarocks path --bin)
+  eval "$(luarocks path --bin)"
 
 and it apply the changes, temporarily, to your shell. To have these variables set permanently, you have to configure the environment variables to your shell configuration (for example, by adding the above line to your <code>.bashrc</code> file if your shell is Bash).
 
