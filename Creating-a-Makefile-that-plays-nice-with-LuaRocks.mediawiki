@@ -72,7 +72,7 @@ The corresponding Makefile looks like this:
    	@echo LUA_BINDIR: $(LUA_BINDIR)
    	@echo LUA_INCDIR: $(LUA_INCDIR)
    	@echo LUA: $(LUA)
-   	
+   
    install:
    	@echo --- install
    	@echo INST_PREFIX: $(INST_PREFIX)
