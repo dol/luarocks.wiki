@@ -68,10 +68,10 @@ The corresponding Makefile looks like this:
    	@echo --- build
    	@echo CFLAGS: $(CFLAGS)
    	@echo LIBFLAG: $(LIBFLAG)
+   	@echo LUA: $(LUA)
    	@echo LUA_LIBDIR: $(LUA_LIBDIR)
    	@echo LUA_BINDIR: $(LUA_BINDIR)
    	@echo LUA_INCDIR: $(LUA_INCDIR)
-   	@echo LUA: $(LUA)
    
    install:
    	@echo --- install
@@ -90,7 +90,6 @@ like this:
    LUA_LIBDIR: /usr/local/lib
    LUA_BINDIR: /usr/local/bin
    LUA_INCDIR: /usr/local/include
-   LUA: lua
    --- install
    INST_PREFIX: /usr/local/lib/luarocks/rocks/lrtest/1.0-1
    INST_BINDIR: /usr/local/lib/luarocks/rocks/lrtest/1.0-1/bin
