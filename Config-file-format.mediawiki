@@ -4,6 +4,11 @@ The location of the configuration file can be configured through flags during in
 
 The default value is platform-dependent; exact paths depend on flags given during installation, but on Unix systems it would be something like <code>/etc/luarocks/config.lua</code> or <code>/etc/luarocks/config-5.1.lua</code> for older versions of lua; on Windows systems, <code>c:\luarocks\config.lua</code>.
 
+Specifically on Unix systems, the following directories are searched (in this order) for a user config file:
+* <code>$XDG_CONFIG_HOME/luarocks/</code>.
+* <code>$HOME/.config/luarocks/</code>.
+* <code>$HOME/.luarocks/</code>.
+
 == Locations ==
 
 * '''rocks_trees''' (array of strings or tables) - The path to the local rocks trees, where rocks are installed. When installing rocks, LuaRocks tries to pick a location to store the rock starting from the bottom of the list; when loading rocks in runtime, LuaRocks scans from the top of the list. This way, if one has the local dir first and the system-wide dir last (this is what the default installation does, for instance), rocks installed by the user take precedence over rocks installed system-wide, and rocks installed by the admin user go to the system-wide dir while user installations go to their home directory. An entry in this table can be:
