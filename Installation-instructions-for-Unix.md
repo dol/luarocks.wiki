@@ -9,7 +9,7 @@ To get a default installation of Lua and LuaRocks under `/usr/local`:
 
 * First, ensure that you have development tools installed on your system, otherwise run the command below to install them.
 ``` 
- -$ sudo apt install build-essential libreadline-dev
+ -$ sudo apt install build-essential libreadline-dev unzip
  ```
 
 * Then to build and install Lua, run the following commands to download the package tar ball, extract, build and install it.
