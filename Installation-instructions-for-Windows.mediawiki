@@ -1,6 +1,6 @@
 There are two packages for Windows:
 
-* if you already have a Lua installation, the <b>single binary</b> package which you can use: get the [http://luarocks.github.io/luarocks/releases latest windows-32.zip file here], unpack it and you'll have a <tt>luarocks.exe</tt> ready to use. 
+* if you already have a Lua installation, the <b>single binary</b> package which you can use: get the [https://linkify.me/x7XNOrJ latest windows-32.zip file here], unpack it and you'll have a <tt>luarocks.exe</tt> ready to use. 
 * we also provide an all-in-one package which includes Lua 5.1 and LuaRocks in source format; get the [http://luarocks.github.io/luarocks/releases latest win32.zip file here]. The instructions below are about this package.
 
 This page refers to the second method. The all-in-one package includes
