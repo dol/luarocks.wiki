@@ -65,6 +65,8 @@ How to handle the list of rocks servers given in the rocks_servers array in the 
 |-
 | [[search]]  || Query the LuaRocks repositories.
 |-
+| [[test]]    || Run the test suite in the current directory.
+|-
 | [[show]]    || Shows information about an installed rock.
 |-
 | [[unpack]]  || Unpack the contents of a rock.
