@@ -1,8 +1,6 @@
 Tasks performed when making a new LuaRocks release:
 
-* Edit `rockspec` to version it (`VER`)
-* Edit `src/luarocks/cfg.lua` to version it (`cfg.program_version` and `cfg.program_series`)
-* Run `makedist $VERSION`
+* Run `makedist $VERSION branch binary sign`
 * Copy `luarocks-$VERSION.tar.gz` and `luarocks-$VERSION-win32.zip` to `gh-pages/releases`
 * Edit `gh-pages/releases/index.html` to add links to both files
 * `git add` new files, `git commit` everything
