@@ -4,6 +4,23 @@
 [http://luarocks.org/releases/luarocks-3.9.0-linux-x86_64.zip Linux binary (x86_64)] -
 [http://luarocks.github.io/luarocks/releases other files]
 
+* `builtin` build mode now always respects CC, CFLAGS and LDFLAGS
+* Check that lua.h version matches the desired Lua version
+* Check that the version of the Lua C library matches the desired Lua version
+* Fixed deployment of non-wrapped binaries
+* Fixed crash when `--lua-version` option is malformed
+* Fixed help message for `--pin` option
+* Unix: use native methods and don't always rely on $USER to determine user
+* Windows: use native CLI tooling more
+* macOS: support .tbd extension when checking for libraries
+* macOS: add XCode SDK path to search paths
+* macOS: add best-effort heuristic for library search using Homebrew paths
+* macOS: avoid quoting issues with LIBFLAG
+* macOS: deployment target is now 11.0 on macOS 11+
+* added DragonFly BSD support
+* LuaRocks test suite now runs on Lua 5.4 and LuaJIT
+* Internal dependencies of standalone LuaRocks executable were bumped
+
 '''Version 3.8.0''' - 08/Nov/2021 - [http://luarocks.org/releases/luarocks-3.8.0.tar.gz Source tarball for Unix] -
 [http://luarocks.org/releases/luarocks-3.8.0-windows-32.zip Windows binary (32-bit)] -
 [http://luarocks.org/releases/luarocks-3.8.0-windows-64.zip Windows binary (64-bit)] -
