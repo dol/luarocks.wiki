@@ -61,7 +61,7 @@ And here is an example using a command:
 ```
 test = {
    type = "command",
-   script = "make test",
+   command = "make test",
 }
 ```
 
