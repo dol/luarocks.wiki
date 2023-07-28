@@ -17,3 +17,4 @@ Deleting all rocks from local tree:
 ```
 luarocks purge --tree=~/.luarocks
 ```
+
