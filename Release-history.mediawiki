@@ -1,3 +1,9 @@
+'''Version 3.11.1''' - 31/May/2024 - [http://luarocks.org/releases/luarocks-3.11.1.tar.gz Source tarball for Unix] -
+[http://luarocks.org/releases/luarocks-3.11.1-windows-32.zip Windows binary (32-bit)] -
+[http://luarocks.org/releases/luarocks-3.11.1-windows-64.zip Windows binary (64-bit)] -
+[http://luarocks.org/releases/luarocks-3.11.1-linux-x86_64.zip Linux binary (x86_64)] -
+[http://luarocks.github.io/luarocks/releases other files]
+
 '''Version 3.11.0''' - 13/Mar/2024 - [http://luarocks.org/releases/luarocks-3.11.0.tar.gz Source tarball for Unix] -
 [http://luarocks.org/releases/luarocks-3.11.0-windows-32.zip Windows binary (32-bit)] -
 [http://luarocks.org/releases/luarocks-3.11.0-windows-64.zip Windows binary (64-bit)] -
